@@ -1,7 +1,7 @@
 {
     "name": "sylvain/tetris",
     "require": {
-        "phpunit/phpunit": "^8.4"
+        "phpunit/phpunit": "^12.5"
     },
     "authors": [
         {
